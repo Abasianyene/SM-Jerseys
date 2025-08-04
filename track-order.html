@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order | SM Jerseys</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body >
+    <div class="container header">
+        <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" width="120px">
+            </div>
+            <nav class="menuicon">
+                <ul id="MenuItems">
+                    <li><div class="menuicon">
+                        <a href="index.html"><img src="images/home.PNG" style="width: 30px;" height="30px"></a>
+                    </div></li>
+                    <li><a href="products1.html"><img src="images/products.PNG" style="width: 28px;" height="28px"></a></li>
+                    <li><a href="about.html"><img src="images/about.PNG" style="width: 28px; height: 28px;"></a></li>
+                    <li><a href="contact.html"><img src="images/contact.PNG" style="width: 28px;" height="28px"></a></li>
+                </ul>
+            </nav>
+            <img src="images/menu.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>    
+    <div style="max-width:500px;margin:60px auto;">
+        <h2 style="color:seagreen;">Track Your Order</h2>
+        <!-- <img src="images/new_ororo.png" style="height: 300px; width: 300px;"> -->
+        <form id="trackForm" style="margin-bottom:24px;">
+            <input type="text" id="orderRef" name="orderRef" placeholder="Enter your order reference" required style="width:70%;padding:8px;">
+            <button type="submit" class="btn">Track</button>
+        </form>
+        <div id="orderStatus"></div>
+    </div>
+    <div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p class="p">Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <a href="#"><img src="images/stores.png"></a>
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="images/logo.png">
+                <p class="p">Our motive is to enhance and give motivation for sports activities while also looking fashionable</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <!-- <li>Return Policy</li> -->
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="http://wa.me/+2349041157384">WhatsApp</a></li>
+                    <li><a href="https://www.instagram.com/smKi.ts">Instagram</a></li>
+                    <!-- <li><a href="">Facebook</a></li> -->
+                    <li><a href="https://www.tiktok.com/@sm.Kits?_t=ZM-8vVatXvdnYE&_r=1">TikTok</a></li>
+                </ul>
+            </div>
+            <hr>
+            <p class="copyright p">&copy; Copyright 2025-SM Jerseys</p>
+        </div>
+    </div>
+    <script>
+    document.getElementById('trackForm').onsubmit = function(e) {
+        e.preventDefault();
+        const ref = document.getElementById('orderRef').value.trim();
+        const orders = JSON.parse(localStorage.getItem('orders') || '[]');
+        const order = orders.find(o => o.payment_ref === ref);
+        const statusDiv = document.getElementById('orderStatus');
+        if (order) {
+            statusDiv.innerHTML = `
+                <div style="background:#f6fff6;padding:18px 20px;border-radius:10px;">
+                    <h3 style="color:seagreen;">Order Found</h3>
+                    <p><strong>Reference:</strong> ${order.payment_ref}</p>
+                    <p><strong>Email:</strong> ${order.email}</p>
+                    <p><strong>Address:</strong> ${order.address}</p>
+                    <h4 style="margin-top:16px;">Items:</h4>
+                    <ul style="list-style:none;padding:0;">
+                        ${order.cart.map(item => {
+                            // Try to get product name from products in localStorage
+                            const products = JSON.parse(localStorage.getItem('products') || '[]');
+                            const prod = products.find(p => String(p.id) === String(item.product_id));
+                            const name = prod && prod.name ? prod.name : `Product ID: ${item.product_id}`;
+                            return `<li>${item.quantity} x ${name}</li>`;
+                        }).join('')}
+                    </ul>
+                    <p style="margin-top:16px;"><strong>Status:</strong> Processing</p>
+                </div>
+            `;
+        } else {
+            statusDiv.innerHTML = `<p style="color:#b50000;font-weight:600;">Order not found. Please check your reference.</p>`;
+        }
+    };
+    </script>
+</body>
+</html>

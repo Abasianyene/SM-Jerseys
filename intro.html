@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Page | SM Jerseys</title>
+    <link rel="stylesheet" href="intro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body class="">
+
+    <div class="header">
+        <img src="images/logo.png" class="intro">
+        <div id="myProgress">
+        <div id="myBar"></div>
+        </div>
+        <button class="btn webApp" onclick="update()">Proceed to Store <i class="fa fa-shopping-bag"></i></button>
+    </div>  
+    <p class="p error">If you're experiencing any problem loading the webapp,<a class="email" href="" style="padding-left: 5px;text-decoration: none;">send us an email.</a></p>
+
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+
+MenuItems.style.maxHeight = "0px";
+function menutoggle(){
+    if(MenuItems.style.maxHeight == "0px")
+{
+    MenuItems.style.maxHeight = "200px";
+}
+else
+{
+    MenuItems.style.maxHeight = "0px";
+}
+}
+
+function update() { 
+  var element = document.getElementById("myBar");    
+  var width = 1; 
+  var identity = setInterval(scene, 15); 
+  function scene() { 
+    if (width >= 100) { 
+      clearInterval(identity);
+      window.location.href = "account.html"; 
+    } else { 
+      width++;  
+      element.style.width = width + '%';  
+      // element.innerHTML = width * 1  + '%'; 
+    } 
+  } 
+} 
+
+    </script>
+
+</body>
+</html>

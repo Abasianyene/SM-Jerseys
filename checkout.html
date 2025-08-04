@@ -1,0 +1,309 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | SM Jerseys</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="">
+
+    <div class="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" width="120px">
+            </div>
+            <nav class="menuicon">
+                <ul id="MenuItems">
+                    <li><div class="menuicon">
+                        <a href="index.html"><img src="images/home.PNG" style="width: 30px;" height="30px"></a>
+                    </div></li>
+                    <li><a href="products1.html"><img src="images/products.PNG" style="width: 28px;" height="28px"></a></li>
+                    <li><a href="about.html"><img src="images/about.PNG" style="width: 28px;" height="28px"></a></li>
+                    <li><a href="contact.html"><img src="images/contact.PNG" style="width: 28px; height: 28px;"></a></li>
+                </ul>
+            </nav>
+            <img src="images/menu.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+
+        <div class="account-page">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2" style="padding-right: 20px;">
+                        <img src="images/sportingceleb.png" style="height: 100%; width: 100%;">
+                    </div>
+                    <div class="col-2">
+                        <div id="checkoutCart" style="margin-top:30px;"></div>
+                        <div id="checkoutTotal"></div><br>
+                        <div class="form-container1" style="height: 450px; width: 520px;">
+                            <h5 style="color: black; opacity: .7; padding-right: 355px; padding-top: 20px; padding-bottom: 10px;">Delivery State</h5>
+                            <select class="select" style="width: 45%;">
+                                <option>Abia</option>
+                                <option>Adamawa</option>
+                                <option>Akwa Ibom</option>
+                                <option>Anambra</option>
+                                <option>Bauchi</option>
+                                <option>Bayelsa</option>
+                                <option>Benue</option>
+                                <option>Borno</option>
+                                <option>Cross River</option>
+                                <option>Delta</option>
+                                <option>Ebonyi</option>
+                                <option>Edo</option>
+                                <option>Ekiti</option>
+                                <option>Enugu</option>
+                                <option>Gombe</option>
+                                <option>Imo</option>
+                                <option>Jigawa</option>
+                                <option>Kaduna</option>
+                                <option>Kano</option>
+                                <option>Katsina</option>
+                                <option>Kebbi</option>
+                                <option>Kogi</option>
+                                <option>Kwara</option>
+                                <option>Lagos</option>
+                                <option>Nassarawa</option>
+                                <option>Niger</option>
+                                <option>Ogun</option>
+                                <option>Ondo</option>
+                                <option>Osun</option>
+                                <option>Oyo</option>
+                                <option>Plateau</option>
+                                <option>Rivers</option>
+                                <option>Sokoto</option>
+                                <option>Taraba</option>
+                                <option>Yobe</option>
+                                <option>Zamfara</option>
+                                <option>FCT(Abuja)</option>
+                            </select>
+                            <h5 style="color: black; opacity: .7; padding-right: 405px; padding-top: 25px;">Email</h5>
+                            <input type="email" id="email" name="email" placeholder="example@email.com" style="width: 90%; height: 32px; border-radius: 0;"><br><br>
+                            <h5 style="color: black; opacity: .7; padding-right: 405px; padding-top: 0px;">Address</h5>
+                            <input type="text" id="address" placeholder="No. Street Name, Town." style="width: 90%; height: 32px; border-radius: 0;"><br>
+                            <p style="padding-right: 310px;"><button type="button" id="payBtn" class="btn">Place Order</button></p>
+                            <div id="checkoutBanner" style="display:none;margin-top:10px;padding:10px 20px;border-radius:8px;font-weight:600;text-align:center;"></div>
+                            
+                        </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="orderConfirmationBanner" style="display:none;margin-top:18px;padding:18px 24px;border-radius:12px;font-weight:600;text-align:center;background:#fff;color:seagreen;box-shadow:0 2px 12px rgba(34,139,34,0.08);"></div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="listCart">
+        </div>
+        <div class="btn2">
+            <button class="close">Close <i class="fa fa-times-circle"></i></button>
+            <button class="checkOut" href="checkout.html" onclick="checkOut()">Check Out <i class="fa fa-credit-card-alt"></i></button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p class="p">Download App for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="images/stores.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="images/logo.png">
+                    <p class="p">Our motive is to enhance and give motivation for sports activities while also looking fashionable</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href="http://wa.me/+2349041157384">Whatsapp</a></li>
+                        <li><a href="https://www.instagram.com/smKi.ts">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/12MU27kAYK3/?mibextid=wwXIfr">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sm.Kits?_t=ZM-8vVatXvdnYE&_r=1">TikTok</a></li>
+                    </ul>
+                </div>
+                <hr>
+                <p class="p copyright">&copy; Copyright 2025-SM Jerseys</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle(){
+            if(MenuItems.style.maxHeight == "0px") {
+                MenuItems.style.maxHeight = "200px";
+            } else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+
+    <script>
+let allProducts = [];
+
+function loadAllProducts(callback) {
+    const files = ['products1.json', 'products2.json', 'products3.json', 'products4.json', 'productsx.json'];
+    let promises = files.map(file => fetch(file).then(r => r.json()));
+    Promise.all(promises).then(results => {
+        allProducts = results.flat();
+        if (typeof callback === "function") callback();
+    });
+}
+
+    // Cart and products from localStorage
+    const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+    const products = JSON.parse(localStorage.getItem('products') || '[]');
+    const checkoutCart = document.getElementById('checkoutCart');
+    const checkoutTotal = document.getElementById('checkoutTotal');
+    const checkoutBanner = document.getElementById('checkoutBanner');
+    
+loadAllProducts(function() {
+    function getCartTotal() {
+        let total = 0;
+        cart.forEach(item => {
+            const product = allProducts.find(p => String(p.id) === String(item.product_id));
+            const price = product ? parseFloat(product.price) : 0;
+            total += price * item.quantity;
+        });
+        // If products not in localStorage, fallback to cart price (if stored)
+        if (total === 0) {
+            cart.forEach(item => {
+                total += (parseFloat(item.price) || 0) * item.quantity;
+            });
+        }
+        return total;
+    }
+
+    function showBanner(message, type = "error") {
+        if (!checkoutBanner) return;
+        checkoutBanner.innerText = message;
+        checkoutBanner.style.display = "block";
+        checkoutBanner.style.background = type === "success" ? "seagreen" : "#b50000";
+        checkoutBanner.style.color = "#fff";
+        setTimeout(() => {
+            checkoutBanner.style.display = "none";
+        }, 3500);
+    }
+    document.getElementById('payBtn').onclick = function(e) {
+        e.preventDefault();
+        let email = document.getElementById('email').value;
+        let address = document.getElementById('address') ? document.getElementById('address').value : '';
+        let amount = getCartTotal();
+        if (cart.length === 0) {
+            showBanner('Your cart is empty. Please add items before checkout.', "error");
+            return;
+        }
+        if (!email) {
+            showBanner('Please enter your email address.', "error");
+            return;
+        }
+        if (amount <= 0) {
+            showBanner('Cart total is invalid. Please try again.', "error");
+            return;
+        }
+        let payAmount = amount * 100;
+
+        var handler = PaystackPop.setup({
+            key: 'pk_test_5987e02a7cb7fed5ae7c8ed23c292b880e5f0e51', // Replace with your Paystack public key
+            email: email,
+            amount: payAmount,
+            currency: "NGN",
+            callback: function(response){
+                // Gather order info
+                let order = {
+                    cart: cart,
+                    email: email,
+                    address: address,
+                    payment_ref: response.reference
+                };
+                // In your Paystack callback, after payment:
+            let orders = JSON.parse(localStorage.getItem('orders') || '[]');
+            orders.push(order); // 'order' is your order object with payment_ref, etc.
+            localStorage.setItem('orders', JSON.stringify(orders));
+                // Save order to localStorage (optional, for tracking)
+                localStorage.setItem('order', JSON.stringify(order));
+                // Clear cart
+                localStorage.removeItem('cart');
+                // Show confirmation banner instead of redirect
+                showOrderConfirmationBanner(order);
+            },
+            onClose: function(){
+                showBanner('Payment window closed.', "error");
+            }
+        });
+        handler.openIframe();
+    };
+
+function showOrderConfirmationBanner(order) {
+    const banner = document.getElementById('orderConfirmationBanner');
+    if (!banner) return;
+    let html = `<h3 style="color:seagreen;margin-bottom:10px;">Thank you for your order!</h3>`;
+    html += `<p style="color:seagreen;">
+        <strong>Order Reference:</strong> 
+        <span id="orderRefText" style="user-select:all;">${order.payment_ref}</span>
+        <button onclick="copyOrderRef()" style="margin-left:8px;padding:3px 10px;font-size:0.95em;border-radius:6px;border:none;background:#e8f5e9;color:seagreen;cursor:pointer;">Copy</button>
+    </p>`;
+    html += `<p style="color:seagreen;"><strong>Email:</strong> ${order.email}</p>`;
+    html += `<p style="color:seagreen;"><strong>Address:</strong> ${order.address}</p>`;
+    html += `<h4 style="color:seagreen;margin-top:18px;">Items:</h4><ul style="list-style:none;padding:0;">`;
+    order.cart.forEach(item => {
+        const product = allProducts.find(p => String(p.id) === String(item.product_id));
+        const name = product && product.name ? product.name : `Product ID: ${item.product_id}`;
+        html += `<li style="color:seagreen;">${item.quantity} x ${name}</li>`;
+    });
+    html += `</ul>`;
+    html += `
+        <a href="index.html" class="btn" style="margin-top:18px;display:inline-block;background:seagreen;color:#fff;padding:10px 28px;border-radius:24px;font-weight:600;text-decoration:none;transition:background 0.2s;">Back to Home</a>
+        <a href="track-order.html" class="btn" style="margin-top:18px;margin-left:10px;display:inline-block;background:#fff;color:seagreen;padding:10px 28px;border-radius:24px;font-weight:600;text-decoration:none;transition:background 0.2s;border:2px solid seagreen;">Track Order</a>
+    `;
+    banner.innerHTML = html;
+    banner.style.display = "block";
+    banner.scrollIntoView({behavior: "smooth"});
+}
+
+// Add this function to your script section
+function copyOrderRef() {
+    const refText = document.getElementById('orderRefText');
+    if (!refText) return;
+    // Use Clipboard API if available
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(refText.textContent).then(function() {
+            refText.nextElementSibling.textContent = "Copied!";
+            setTimeout(() => { refText.nextElementSibling.textContent = "Copy"; }, 1200);
+        });
+    } else {
+        // Fallback for older browsers
+        const range = document.createRange();
+        range.selectNode(refText);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        try {
+            document.execCommand('copy');
+            refText.nextElementSibling.textContent = "Copied!";
+            setTimeout(() => { refText.nextElementSibling.textContent = "Copy"; }, 1200);
+        } catch (err) {}
+        window.getSelection().removeAllRanges();
+    }
+}
+});
+    </script>
+</body>
+</html>

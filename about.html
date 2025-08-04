@@ -1,0 +1,277 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | SM Jerseys</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body class="">
+
+    <div class="container header">
+        <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" width="120px">
+            </div>
+            <nav class="menuicon">
+                <ul id="MenuItems">
+                    <li><div class="menuicon">
+                        <a href="index.html"><img src="images/home.PNG" style="width: 30px;" height="30px"></a>
+                    </div></li>
+                    <li><a href="products1.html"><img src="images/products.PNG" style="width: 28px;" height="28px"></a></li>
+                    <li><a href="about.html"><img src="images/about.PNG" style="width: 28px; height: 28px; opacity: .4;"></a></li>
+                    <li><a href="contact.html"><img src="images/contact.PNG" style="width: 28px;" height="28px"></a></li>
+                    <!-- <li><a href="account.html"><img src="images/account.PNG" style="width: 28px;" height="28px"></a></li> -->
+                    <!-- <li><a class="cart-icon"><img src="images/cart.png" style="width: 30px;" height="30px"><span class="cart-icon">0</span></a></li> -->
+                </ul>
+            </nav>
+            <img src="images/menu.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+
+        <div class="account-page">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2">
+                        <img src="images/naijaceleb.png" style="height: 100%; width: 100%;">
+                    </div>
+    
+                    <div class="col-2">
+                        <div class="form-container" style="height: 680px; width: 450px; border-radius: .5; ">
+                            <br><div class="title" style="font-size: x-large; margin-bottom: 30px;"><b>ABOUT OUR BRAND</b></div>
+                            <p class="p" style="padding-left: 25px; padding-right: 25px; font-size: 18px; ">SM Jerseys is your one-stop online destination for authentic football jerseys.<br>Browse our vast collection of officially licensed jerseys from top leagues like the EPL, La Liga, Serie A, Bundesliga, Ligue 1 and even more.<br>With a user-friendly interface and secure checkout, you can easily find and purchase your favourite team's or player's jersey.<br>Whether you're a die-hard fan or just looking for a stylish addition to your wardrobe, SM Jerseys has got you covered.<br>Enjoy fast delivery, affordable prices and exceptional customer service.<br>Gear up and show off your team spirit with SM Jerseys.</p>
+                            <a href="products1.html" class="btn">Shop Now <i class="fa fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="listCart">
+            <!-- <div class="item">
+                <div class="image"><img src="images/newcastle_home.JPG"></div>
+                <div class="name">Newcastle United Home Kit 24/25</div>
+                <div class="totalprice"><p class="p">16000.00</p></div>
+                <div class="quantity">
+                    <span class="minus">-</span>
+                    <span>0</span>
+                    <span class="plus">+</span>
+                </div>
+            </div> -->
+        </div>
+        <div class="btn2">
+        <button class="close">Close <i class="fa fa-times-circle"></i></button>
+    <button class="checkOut" href="checkout.html" onclick="checkOut()">Check Out <i class="fa fa-credit-card-alt"></i></button>
+        </div>
+      </div>
+
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p class="p">Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="images/stores.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="images/logo.png">
+                <p class="p">Our motive is to enhance and give motivation for sports activities while also looking fashionable</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Ploicy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Folow Us</h3>
+                <ul>
+                    <li><a href="http://wa.me/+2349041157384">Whatsapp</a></li>
+                    <li><a href="https://www.instagram.com/smKi.ts">Instagram</a></li>
+                    <!-- <li><a href="">Facebook</a></li> -->
+                    <li><a href="https://www.tiktok.com/@sm.Kits?_t=ZM-8vVatXvdnYE&_r=1">TikTok</a></li>
+                </ul>
+            </div>
+            <hr>
+            <p class="copyright p">&copy; Copyright 2025-SM Jerseys</p>
+        </div>
+    </div>
+
+    <script>
+
+function checkOut(){
+  window.location.href = "checkout.html";
+}
+
+        var MenuItems = document.getElementById("MenuItems");
+
+MenuItems.style.maxHeight = "0px";
+function menutoggle(){
+    if(MenuItems.style.maxHeight == "0px")
+{
+    MenuItems.style.maxHeight = "200px";
+}
+else
+{
+    MenuItems.style.maxHeight = "0px";
+}
+}
+
+let iconCart = document.querySelector('.cart-icon');
+        let closeCart = document.querySelector('.close');
+        let body = document.querySelector('body');
+        let listProductHTML = document.querySelector('.listProduct');
+        let listCartHTML = document.querySelector('.listCart')
+        let iconCartSpan = document.querySelector('.cart-icon span');
+
+        let listProducts = [];
+        let carts = [];
+
+        iconCart.addEventListener('click', () => {
+            body.classList.toggle('showCart')
+        })
+
+        closeCart.addEventListener('click', () => {
+            body.classList.toggle('showCart')
+        })
+
+        const addDataToHTML = () => {
+            listProductHTML.innerHTML = '';
+            if(listProducts.length > 0){
+                listProducts.forEach(product => {
+                    let newProduct = document.createElement('div');
+                    newProduct.classList.add('item');
+                    newProduct.dataset.id = product.id;
+                    newProduct.innerHTML = `
+                    <div class="col-4">
+                    <a><img src="${product.image}"></a>
+            <h4>${product.name}</h4>
+              <div class="rating">${product.rating}</div>
+            <p>&#8358;${product.price}</p>
+            <button class="btn addCart"><i class="fa fa-cart-plus"></i></button>
+            </div>
+            `;
+            listProductHTML.appendChild(newProduct);
+                })
+            }
+        }
+        listProductHTML.addEventListener('click', (event) => {
+            let positionClick = event.target;
+            if(positionClick.classList.contains('addCart')){
+                let product_id = positionClick.parentElement.dataset.id;
+                addToCart(product_id);
+            }
+        })
+
+        const addToCart = (product_id) => {
+            let positionThisProductInCart = carts.findIndex((value) => value.product_id == product_id)
+            if(carts.length <=0){
+                carts = [{
+                    product_id: product_id,
+                    quantity: 1
+                }]
+            }else if(positionThisProductInCart < 0){
+                carts.push({
+                    product_id: product_id,
+                    quantity: 1
+                });
+            }else{
+                carts[positionThisProductInCart].quantity = carts[positionThisProductInCart].quantity + 1;
+            }
+            addCartToHTML();
+            addCartToMemory();
+        }
+        const addCartToMemory = () => {
+            localStorage.setItem('cart', JSON.stringify(carts));
+        }
+        const addCartToHTML = () => {
+            listCartHTML.innerHTML = '';
+            let totalQuantity = 0;
+            if(carts.length > 0){
+                carts.forEach(cart => {
+                    totalQuantity = totalQuantity + cart.quantity;
+                    let newCart = document.createElement('div');
+                    newCart.classList.add('item');
+                    newCart.dataset.id = cart.product_id;
+                    let positionProduct = listProducts.findIndex((value) => value.id == cart.product_id);
+                    let info = listProducts[positionProduct];
+                    newCart.innerHTML =  `
+                    <div class="image"><img src="${info.image}"></div>
+            <div class="name">${info.name}</div>
+            <div class="totalPrice p">&#8358;${info.price *cart.quantity}</div>
+            <div class="quantity">
+                <span class="minus">-</span>
+                <span>${cart.quantity}</span>
+                <span class="plus">+</span>
+            </div>
+            `;
+            listCartHTML.appendChild(newCart);
+                })
+            }
+            iconCartSpan.innerText = totalQuantity;
+        }
+
+        listCartHTML.addEventListener('click', (event) => {
+            let positionClick = event.target;
+            if(positionClick.classList.contains('minus') || positionClick.classList.contains('plus')){
+                let product_id = positionClick.parentElement.parentElement.dataset.id;
+                let type = 'minus';
+                if(positionClick.classList.contains('plus')){
+                    type = 'plus';
+                }
+                changeQuantity(product_id, type);
+            }
+        })
+
+        const changeQuantity = (product_id, type) => {
+            let positionItemInCart = carts.findIndex((value) => value.product_id == product_id);
+            if(positionItemInCart >= 0){
+                switch (type) {
+                    case 'plus':
+                        carts[positionItemInCart].quantity = carts[positionItemInCart].quantity + 1;
+                        break;
+
+                    default:
+                        let valueChange = carts[positionItemInCart].quantity - 1;
+                        if(valueChange > 0){
+                            carts[positionItemInCart].quantity = valueChange;
+                        }else{
+                            carts.splice(positionItemInCart, 1);
+                        }
+                        break;
+                }
+            }
+            addCartToMemory();
+            addCartToHTML();
+        }
+
+        const initApp = () => {
+            fetch('index.json')
+            .then(response => response.json())
+            .then(data => {
+                listProducts = data;
+                addDataToHTML();
+
+                if(localStorage.getItem('cart')){
+                    carts = JSON.parse(localStorage.getItem('cart'));
+                    addCartToHTML();
+                }
+            })
+        }
+        initApp();
+
+    function checkOut(){
+  window.location.href = "checkout.html";
+}
+    </script>
+
+</body>
+</html>

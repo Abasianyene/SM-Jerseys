@@ -1,0 +1,86 @@
+[
+    {
+        "id": 13,
+        "name": "Liverpool 3rd Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/liverpool_away.JPG"
+    },
+    {
+        "id": 14,
+        "name": "Barcelona Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star-half-o'></i>",
+        "price": "15000.00",
+        "image": "images/barcelona_home.JPG"
+    },
+    {
+        "id": 15,
+        "name": "Fulham Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/fulham_home.JPG"
+    },
+    {
+        "id": 16,
+        "name": "Chelsea 3rd Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star-o'></i>",
+        "price": "16000.00",
+        "image": "images/chelsea_3rd.JPG"
+    },
+    {
+        "id": 17,
+        "name": "Chelsea Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star-o'></i>",
+        "price": "15000.00",
+        "image": "images/chelsea_home.JPG"
+    },
+    {
+        "id": 18,
+        "name": "Bayern Munich Away Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/bayern_away.WEBP"
+    },
+    {
+        "id": 19,
+        "name": "Manchester United 3rd Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/manu_3rd.WEBP"
+    },
+    {
+        "id": 20,
+        "name": "Tottenham Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/tottenham_home.JPG"
+    },
+    {
+        "id": 21,
+        "name": "Real Madrid Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "15000.00",
+        "image": "images/real_home.JPG"
+    },
+    {
+        "id": 22,
+        "name": "Manchester United Home Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star-o'></i>",
+        "price": "15000.00",
+        "image": "images/manu_home.JPG"
+    },
+    {
+        "id": 23,
+        "name": "Newcastle United Away Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star-o'></i>",
+        "price": "16000.00",
+        "image": "images/newcastle_away.JPG"
+    },
+    {
+        "id": 24,
+        "name": "Arsenal Away Kit 24/25",
+        "rating": "<i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i> <i class='fa fa-star'></i>",
+        "price": "16000.00",
+        "image": "images/arsenal_away.JPG"
+    }
+]

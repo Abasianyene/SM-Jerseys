@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | SM Jerseys</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body class="">
+    <div class="header container">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" width="120px">
+                </div>
+
+                <div class="search-bar">
+                    <input class="search" style="flex: 1;" placeholder="Search">
+                    <i class="fa fa-search" style="margin-left: -25px; color: #555;"></i>
+                </div>
+                
+                <nav class="menuicon">
+                    <ul id="MenuItems">
+                        <li><div class="menuicon">
+                            <a href="index.html"><img src="images/home.PNG" style="width: 30px;" height="30px"></a>
+                        </div></li>
+                        <li><a href=""><img src="images/products.PNG" style="width: 28px; height: 28px; opacity: .4;"></a></li>
+                        <li><a href="about.html"><img src="images/about.PNG" style="width: 28px;" height="28px"></a></li>
+                        <li><a href="contact.html"><img src="images/contact.PNG" style="width: 28px;" height="28px"></a></li>
+                        <!-- <li><a href="account.html"><img src="images/account.PNG" style="width: 28px;" height="28px"></a></li> -->
+                        <li>
+                            <div class="cart-icon">
+                                <img src="images/cart.png" style="width: 30px;" height="30px">
+                                <span>0</span>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+                <img src="images/menu.jpg" class="menu-icon" onclick="menutoggle()">
+            </div>
+        </div>
+    </div>
+
+    <!-- <?php include 'preference.php'; showRecommendationBanner(); ?> -->
+
+    <div class="small-container container">
+        <div class="row row-2">
+            <h2>All Products</h2>
+            <select>
+                <option>Default Sorting</option>
+                <option>Sort by Season</option>
+                <option>Sort by Price</option>
+                <option>Sort by Kit type</option>
+            </select>
+        </div>
+
+        <!-- 
+            Remove hardcoded product HTML.
+            The products will be loaded dynamically by cart.js from index.json.
+        -->
+        <div class="row listProduct">
+            <!-- Products will be loaded here by cart.js -->
+        </div>
+
+<div class="page-btn" style="padding-top: 20px;">
+    <span data-page="1" style="background-color: seagreen; color: #fff;">1</span>
+    <span data-page="2">2</span>
+    <span data-page="3">3</span>
+    <span data-page="4">4</span>
+    <span data-page="x">&#8594;</span>
+</div>
+    </div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="listCart"></div>
+        <div class="btn2">
+            <button class="close">Close <i class="fa fa-times-circle"></i></button>
+            <button class="checkOut" href="checkout.html" onclick="checkOut()">Check Out <i class="fa fa-credit-card-alt"></i></button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p class="p">Download App for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="images/stores.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="images/logo.png">
+                    <p class="p">Our motive is to enhance and give motivation for sports activities while also looking fashionable</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Ploicy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href="http://wa.me/+2349041157384">Whatsapp</a></li>
+                        <li><a href="https://www.instagram.com/smKi.ts">Instagram</a></li>
+                        <!-- <li><a href="">Facebook</a></li> -->
+                        <li><a href="https://www.tiktok.com/@sm.Kits?_t=ZM-8vVatXvdnYE&_r=1">TikTok</a></li>
+                    </ul>
+                </div>
+                <hr>
+                <p class="copyright p">&copy; Copyright 2025-SM Jerseys</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    function checkOut(){
+        window.location.href = "checkout.html";
+    }
+
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = "0px";
+    function menutoggle(){
+        if(MenuItems.style.maxHeight == "0px") {
+            MenuItems.style.maxHeight = "200px";
+        } else {
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+    </script>
+    <script src="cart.js"></script>
+</body>
+</html>

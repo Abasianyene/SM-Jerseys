@@ -1,0 +1,255 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | SM Jerseys</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=login"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<body>
+
+    <div class="container header">
+        <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" width="120px">
+            </div>
+            <nav class="menuicon">
+                <ul id="MenuItems">
+                    <li><div class="menuicon">
+                        <!-- <a href="index.html"><img src="images/home.PNG" style="width: 30px;" height="30px"></a> -->
+                    </div></li>
+                    <!-- <li><a href="products1.html"><img src="images/products.PNG" style="width: 28px;" height="28px"></a></li> -->
+                    <!-- <li><a href="about.html"><img src="images/about.PNG" style="width: 28px;" height="28px"></a></li> -->
+                    <!-- <li><a href="contact.html"><img src="images/contact.PNG" style="width: 28px;" height="28px"></a></li> -->
+                    <!-- <li><a href="account.html"><img src="images/account.PNG" style="width: 28px; height: 28px; opacity: .4;"></a></li> -->
+                    <!-- <li><a class="cart-icon"><img src="images/cart.png" style="width: 30px;" height="30px"><span class="cart-icon">0</span></a></li> -->
+                </ul>
+            </nav>
+            <!-- <a href="cart.html"><img src="images/cart.png" width="35px" height="35px"></a> -->
+            <img src="images/menu.jpg" class="menu-icon" onclick="menutoggle()">
+        </div>
+
+        <div class="account-page">
+            <div class="container">
+                <div class="row">
+                    <div class="col-2">
+                        <img src="images/femalemodel1.png" style="height: 100%; width: 100%;">
+                    </div>
+    
+                    <div class="col-2">
+                        <div class="form-container">
+                            <div class="form-btn">
+                                <span onclick="login()">Login</span>
+                                <span onclick="register()">Register</span>
+                                <hr id="indicator">
+                            </div>
+    
+                            <form id="loginform">
+                                <input type="text" placeholder="Username" name="username">
+                                <input type="password" name="password" placeholder="Password">
+                                <button type="submit" class="btnf">Login</button>
+                                <br>
+                                <a style="color: seagreen;" href="" class="linked">Forgot Password?</a>
+                                <br>
+                                <p class="or">or</p>
+                                <button type="submit" class="btn applelogin" style="padding-top: 8px; color: #414141; background-color: #77777729;">Sign in with Apple <i class="fa fa-apple"></i></button>
+                            </form>
+
+                            <form id="regform">
+                                <input type="text" name="username" placeholder="Username">
+                                <input type="email" name="email" placeholder="Email">
+                                <input type="password" name="password" placeholder="Password">
+                                <button type="submit" class="btnf">Register</button>
+                            </form>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="banner-message" style="display:none;position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:9999;min-width:250px;padding:12px 30px;border-radius:10px;font-weight:600;text-align:center;"></div>
+
+    <div class="cartTab">
+        <h1>Shopping Cart</h1>
+        <div class="listCart">
+        </div>
+        <div class="btn2">
+        <button class="close">Close <i class="fa fa-times-circle"></i></button>
+    <button class="checkOut" href="checkout.html" onclick="checkOut()">Check Out <i class="fa fa-credit-card-alt"></i></button>
+        </div>
+      </div>
+
+
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p class="p">Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="images/stores.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="images/logo.png">
+                <p class="p">Our motive is to enhance and give motivation for sports activities while also looking fashionable</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Ploicy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Folow Us</h3>
+                <ul>
+                    <li><a href="http://wa.me/+2349041157384">Whatsapp</a></li>
+                    <li><a href="https://www.instagram.com/smKi.ts">Instagram</a></li>
+                    <!-- <li><a href="">Facebook</a></li> -->
+                    <li><a href="https://www.tiktok.com/@sm.Kits?_t=ZM-8vVatXvdnYE&_r=1">TikTok</a></li>
+                </ul>
+            </div>
+            <hr>
+            <p class="p copyright">&copy; Copyright 2025-SM Jerseys</p>
+        </div>
+    </div>
+
+    <script>
+
+    function checkOut(){
+  window.location.href = "checkout.html";
+}
+        var MenuItems = document.getElementById("MenuItems");
+
+MenuItems.style.maxHeight = "0px";
+function menutoggle(){
+    if(MenuItems.style.maxHeight == "0px")
+{
+    MenuItems.style.maxHeight = "200px";
+}
+else
+{
+    MenuItems.style.maxHeight = "0px";
+}
+}
+
+        var loginform = document.getElementById("loginform");
+        var regform = document.getElementById("regform");
+        var indicator = document.getElementById("indicator");
+
+
+        function register(){
+            regform.style.transform = "translateX(0px)";
+            loginform.style.transform = "translateX(0px)";
+            indicator.style.transform = "translateX(100px)";
+        }
+
+        function login(){
+            regform.style.transform = "translateX(300px)";
+            loginform.style.transform = "translateX(300px)";
+            indicator.style.transform = "translateX(0px)";
+        }
+    </script>
+
+<script>
+document.getElementById('regform').onsubmit = function(e) {
+    e.preventDefault();
+    var form = e.target;
+    var data = new FormData(form);
+    fetch('register.php', {
+        method: 'POST',
+        body: data
+    })
+    .then(res => res.json())
+    .then(res => {
+        if(res.success) {
+            alert('Registration successful! Please login.');
+            login();
+        } else {
+            alert(res.message || 'Registration failed.');
+        }
+    });
+};
+
+document.getElementById('loginform').onsubmit = function(e) {
+    e.preventDefault();
+    var form = e.target;
+    var data = new FormData(form);
+    fetch('login.php', {
+        method: 'POST',
+        body: data
+    })
+    .then(res => res.json())
+    .then(res => {
+        if(res.success) {
+            alert('Login successful!');
+            window.location.href = 'index.html';
+        } else {
+            alert(res.message || 'Login failed.');
+        }
+    });
+};
+</script>
+
+<script>
+function showBanner(message, type = "success") {
+    const banner = document.getElementById('banner-message');
+    banner.innerText = message;
+    banner.style.display = "block";
+    banner.style.background = type === "success" ? "seagreen" : "#b50000";
+    banner.style.color = "#fff";
+    banner.style.boxShadow = "0 2px 10px rgba(0,0,0,0.15)";
+    setTimeout(() => {
+        banner.style.display = "none";
+    }, 3500);
+}
+
+document.getElementById('regform').onsubmit = function(e) {
+    e.preventDefault();
+    var form = e.target;
+    var data = new FormData(form);
+    fetch('register.php', {
+        method: 'POST',
+        body: data
+    })
+    .then(res => res.json())
+    .then(res => {
+        if(res.success) {
+            showBanner('Registration successful! Please login.', "success");
+            login();
+        } else {
+            showBanner(res.message || 'Registration failed.', "error");
+        }
+    });
+};
+
+document.getElementById('loginform').onsubmit = function(e) {
+    e.preventDefault();
+    var form = e.target;
+    var data = new FormData(form);
+    fetch('login.php', {
+        method: 'POST',
+        body: data
+    })
+    .then(res => res.json())
+    .then(res => {
+        if(res.success) {
+            showBanner('Login successful!', "success");
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1200);
+        } else {
+            showBanner(res.message || 'Login failed.', "error");
+        }
+    });
+};
+</script>
+</body>
+</html>
